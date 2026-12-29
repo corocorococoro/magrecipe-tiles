@@ -1,0 +1,73 @@
+/* Inventory and filters */
+fieldset {
+  border: 0;
+  padding: 0;
+  margin-top: 18px;
+  min-width: 0;
+}
+legend,
+summary,
+#partsTotal {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+#partsTotal {
+  color: var(--accent);
+}
+details {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+summary {
+  cursor: pointer;
+  margin-bottom: 0;
+}
+.options label {
+  position: relative;
+}
+.options input {
+  position: absolute;
+  opacity: 0;
+}
+.options input:focus-visible + span {
+  outline: 2px solid var(--accent);
+}
+.options span,
+.options button {
+  border: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  border-radius: 24px;
+}
+.options input:checked + span,
+.options [aria-pressed='true'] {
+  background: #e8f1ff;
+  color: #105bbd;
+  border-color: #a3c8ff;
+}
+.stocklist {
+  max-height: 38dvh;
+  overflow: auto;
+  border-block: 1px solid var(--line);
+  padding-right: 7px;
+}
+.part {
+  gap: 8px;
+  padding: 8px 0;
+  font-size: 14px;
+  font-weight: 650;
+}
+.part input {
+  width: 77px;
+  margin-left: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px;
+  text-align: center;
+}

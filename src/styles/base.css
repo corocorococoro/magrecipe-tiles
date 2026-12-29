@@ -1,0 +1,107 @@
+@font-face {
+  font-family: Zen;
+  src: url(zen.woff);
+  font-display: swap;
+}
+:root {
+  --ink: #202e47;
+  --dim: #626f83;
+  --accent: #1769e2;
+  --muted: #f3f6fa;
+  --line: #e3e8ef;
+  --round: Zen, 'Hiragino Maru Gothic ProN', 'Noto Sans CJK JP', sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font:
+    16px/1.65 -apple-system,
+    BlinkMacSystemFont,
+    'Hiragino Kaku Gothic ProN',
+    'Yu Gothic',
+    'Noto Sans CJK JP',
+    sans-serif;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+[hidden] {
+  display: none !important;
+}
+h1,
+h2,
+h3,
+p,
+figure,
+fieldset {
+  margin: 0;
+}
+button,
+input {
+  color: inherit;
+  font: inherit;
+}
+button,
+a {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font-weight: 650;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition:
+    color 0.15s,
+    background-color 0.15s;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+svg {
+  display: block;
+}
+.icon {
+  width: 21px;
+  height: 21px;
+  flex: none;
+}
+:focus-visible {
+  outline: 3px solid #63a3ff;
+  outline-offset: 3px;
+}
+.wrap {
+  width: min(1180px, 91.5%);
+  margin-inline: auto;
+}
+.bar,
+.brand,
+.search,
+nav,
+.toolbar,
+h1,
+.tools,
+.meta,
+.meta span,
+.actions,
+.part,
+.needs,
+.options,
+.title {
+  display: flex;
+  align-items: center;
+}

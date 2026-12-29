@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>マグレシピの起動を修復</title>
+<link rel="icon" href="./icons/app-192.png">
+<style>
+body{margin:0;color:#1d304b;background:#f2f6fc;font:16px/1.75 system-ui,sans-serif}
+main{max-width:26rem;margin:10vh auto;padding:28px;background:white;border-radius:24px}
+img{border-radius:16px}h1{font-size:1.36rem;margin:14px 0}p{margin:12px 0}
+a,button{font:inherit;font-weight:bold;color:#155cc9}button{display:block;color:white;background:#1669dc;border:none;padding:10px 20px;border-radius:14px;margin:16px 0;cursor:pointer}button[hidden]{display:none}
+</style>
+<script defer src="./repair.js"></script>
+</head>
+<body>
+<main>
+<img src="./icons/app-192.png" alt="" width="64" height="64">
+<h1>マグレシピの起動を修復</h1>
+<p id="status" role="status">起動に使うファイルを更新しています。完了するとレシピ一覧に戻ります。</p>
+<p>お気に入りや保存した写真はそのまま残ります。</p>
+<button id="retry" hidden>もう一度試す</button>
+<a href="./">レシピ一覧を開く</a>
+</main>
+</body>
+</html>

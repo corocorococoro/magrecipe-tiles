@@ -1,0 +1,107 @@
+/* Materials stay with the recipe when a family resumes a saved step. */
+.prepare {
+  padding: 0;
+  margin: 0 0 10px;
+  border: 0;
+  background: #edf5ff;
+  border-radius: 13px;
+}
+.book .prepare {
+  margin-inline: 16px;
+}
+.prepare summary {
+  padding: 11px 14px;
+  color: #14579f;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.materials {
+  display: grid;
+  gap: 5px;
+  padding: 0 12px;
+}
+.materials span {
+  background: white;
+  border-radius: 9px;
+  padding: 8px 11px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.prepare p {
+  margin: 0;
+  padding: 10px 14px;
+}
+.prepare .tip {
+  padding-top: 0;
+  color: #184674;
+}
+.bookNotice {
+  margin: 0 18px 12px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.bigPhoto .bookNotice,
+.bigPhoto .prepare,
+.bigPhoto #restartBook {
+  display: none;
+}
+#restartBook,
+#returnList {
+  display: flex;
+  margin: 8px auto 0;
+  min-height: 44px;
+  color: #155aba;
+  font-size: 14px;
+}
+#restartBook[hidden] {
+  display: none;
+}
+#returnList {
+  margin-top: 20px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  width: 100%;
+}
+dialog .morePhotos > figure {
+  margin: 8px 0 14px;
+}
+.stepHint {
+  font-size: 13px;
+  color: #1659a9;
+  font-weight: bold;
+}
+.play > div {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+.play figure {
+  margin: 0;
+  flex: 1;
+  max-width: 275px;
+}
+.play figure img {
+  height: auto;
+  max-height: 38dvh;
+}
+.play figcaption {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+  font-weight: 600;
+}
+@media (max-width: 600px) {
+  dialog .heart,
+  #close {
+    width: 44px;
+    height: 44px;
+    top: 11px;
+  }
+  dialog .heart {
+    left: 10px;
+  }
+  #close {
+    right: 10px;
+  }
+}

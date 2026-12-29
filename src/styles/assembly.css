@@ -1,0 +1,96 @@
+/* A gallery shows different views of a finished build, without step controls. */
+dialog:not(.bigPhoto) .gallery .bookFrame {
+  height: clamp(145px, 31dvh, 300px);
+}
+.gallery .bookCaption {
+  justify-content: center;
+  min-height: 36px;
+  padding-bottom: 0;
+  text-align: center;
+}
+.gallery .bookCaption strong {
+  font: inherit;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--dim);
+}
+.gallery .bookStrip {
+  padding-top: 6px;
+}
+.bigPhoto .gallery .bookStrip {
+  display: flex;
+  flex: none;
+}
+.bigPhoto .gallery #backToAssembly {
+  display: none;
+}
+.assemblyFigure {
+  position: relative;
+  background: #f5f8fd;
+  touch-action: pan-y pinch-zoom;
+}
+#assemblyDrawing svg {
+  width: 100%;
+  height: clamp(160px, min(64vw, 34dvh), 334px);
+}
+.assemblyFigure #rotate {
+  top: 5px;
+  left: 6px;
+  right: auto;
+  bottom: auto;
+  height: 40px;
+  padding: 0 10px;
+}
+.assemblyBar,
+.assemblyText {
+  margin-inline: 18px;
+}
+.assemblyBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--dim);
+  font-size: 12px;
+  gap: 6px;
+}
+#seeViews,
+#backToAssembly {
+  color: #155aba;
+  min-height: 44px;
+  font-size: 14px;
+}
+#backToAssembly {
+  display: flex;
+  margin: -6px auto 4px;
+}
+.assemblyText > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 36px;
+}
+#firstStep {
+  font-size: 13px;
+  color: #155aba;
+  min-height: 36px;
+}
+.assemblyText strong {
+  font-size: 14px;
+  color: #1156af;
+}
+.assemblyText p {
+  margin: 4px 0 16px;
+  line-height: 1.65;
+  min-height: 4.95em;
+  font-size: 16px;
+  font-weight: 550;
+}
+#prevStep {
+  background: #eff4fc;
+  color: #254979;
+}
+#nextStep {
+  background: var(--accent);
+  color: white;
+  font-size: 16px;
+}

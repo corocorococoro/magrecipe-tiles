@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "マグレシピ",
+  "short_name": "マグレシピ",
+  "lang": "ja",
+  "description": "写真と図解で親子で作れる、マグビルドのレシピ集",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "icons/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "お気に入り", "url": "./#saved" },
+    { "name": "写真で作る", "url": "./#photo-steps" }
+  ]
+}

@@ -1,0 +1,43 @@
+.credits a {
+  gap: 13px;
+  justify-content: flex-start;
+}
+.credits a > img {
+  width: 76px;
+  max-height: 124px;
+  object-fit: contain;
+  background: var(--muted);
+  border-radius: 9px;
+}
+.credits a > .icon {
+  margin-left: auto;
+}
+.credits a small {
+  margin: 4px 0;
+  font-weight: 700;
+}
+.credits .publisher {
+  display: block;
+  color: var(--dim);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.reference button {
+  display: flex;
+  margin-top: 8px;
+  text-align: left;
+  color: #165eae;
+}
+@media (max-width: 420px) {
+  .credits a {
+    gap: 9px;
+    padding: 10px;
+  }
+  .credits a > img {
+    width: 62px;
+  }
+  .credits a small {
+    font-size: 12px;
+  }
+}

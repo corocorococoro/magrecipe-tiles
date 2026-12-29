@@ -1,0 +1,39 @@
+#appMenu {
+  width: 44px;
+  margin-right: -9px;
+}
+#appMenu:hover {
+  color: var(--accent);
+}
+.appSettings h2 {
+  padding-right: 42px;
+}
+.appSettings h3 {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.appSettings .primary {
+  width: 100%;
+}
+.appSettings progress {
+  accent-color: var(--accent);
+  width: 100%;
+  height: 9px;
+}
+#offlineStatus {
+  font-weight: 650;
+  margin-bottom: 0;
+}
+@media (max-width: 600px) {
+  .bar nav {
+    gap: 6px;
+  }
+}
+@media (max-width: 350px) {
+  #favs span {
+    display: none;
+  }
+  #favs {
+    width: 44px;
+  }
+}

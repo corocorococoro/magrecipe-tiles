@@ -1,0 +1,249 @@
+/* Still photos stay on the selected page until a reader turns it. */
+.book {
+  position: relative;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+}
+.bookHeading {
+  display: grid;
+  place-content: center;
+  text-align: center;
+  padding: 10px 62px;
+  min-height: 69px;
+  line-height: 1.4;
+}
+.bookHeading small {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.bookHeading h2 {
+  font: 19px/1.4 var(--round);
+}
+.bookFrame {
+  display: block;
+  width: 100%;
+  height: clamp(175px, min(48dvh, 91dvh - 350px), 520px);
+  background: #eef2f7;
+  position: relative;
+  overflow: hidden;
+  cursor: zoom-in;
+  touch-action: pan-y pinch-zoom;
+}
+.bookFrame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.bookFrame:focus-visible {
+  outline-offset: -4px;
+}
+#zoomText {
+  position: absolute;
+  bottom: 9px;
+  right: 10px;
+  color: #fff;
+  background: #14243bc9;
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 4px 11px;
+  border-radius: 16px;
+}
+.bookCaption,
+.bookNav,
+.bookStrip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-inline: auto;
+  width: calc(100% - 36px);
+  max-width: 540px;
+}
+.bookCaption {
+  min-height: 68px;
+  padding: 8px 0;
+  line-height: 1.45;
+}
+.bookCaption strong {
+  font: 18px/1.4 var(--round);
+}
+#pageNumber {
+  font-size: 14px;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+  padding: 5px 10px;
+  flex: none;
+  border-radius: 12px;
+  color: #1156af;
+  background: #eaf3ff;
+}
+.bookNav button {
+  flex: 1;
+  font: 18px/1.3 var(--round);
+  border-radius: 16px;
+  min-height: 50px;
+}
+#prevPhoto {
+  background: #eff4fc;
+  color: #254979;
+}
+#nextPhoto {
+  background: var(--accent);
+  color: white;
+}
+#prevPhoto .icon {
+  transform: rotate(180deg);
+}
+#nextPhoto.again .icon {
+  display: none;
+}
+.bookNav button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+.bookStrip {
+  position: relative;
+  padding: 12px 0 4px;
+  gap: 7px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  overscroll-behavior-inline: contain;
+  justify-content: safe center;
+}
+.bookStrip button {
+  min-width: 0;
+  border-radius: 11px;
+  flex: 0 0 57px;
+  height: 53px;
+  position: relative;
+  border: 2px solid transparent;
+  padding: 2px;
+}
+.bookStrip img {
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 7px;
+  object-fit: cover;
+}
+.bookStrip button[aria-pressed='true'] {
+  border-color: var(--accent);
+}
+.bookStrip button:focus-visible {
+  outline-offset: -1px;
+}
+.bookStrip span {
+  position: absolute;
+  bottom: 3px;
+  left: 3px;
+  min-width: 18px;
+  line-height: 18px;
+  color: white;
+  border-radius: 6px;
+  font-size: 11px;
+  background: #132744c4;
+}
+.bookStrip button[aria-pressed='true'] span {
+  background: var(--accent);
+}
+.morePhotos {
+  padding: 0;
+  border-block: 1px solid var(--line);
+  margin: 16px 0;
+}
+.morePhotos summary {
+  padding-block: 14px;
+  color: #155aba;
+}
+.morePhotos > figure {
+  margin: 0;
+}
+.book + .content {
+  padding-top: 16px;
+}
+dialog.bigPhoto {
+  width: 100vw;
+  max-width: 100vw;
+  max-height: 100dvh;
+  height: 100dvh;
+  border-radius: 0;
+}
+.bigPhoto .book {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+  border: 0;
+}
+.bigPhoto .bookFrame {
+  flex: 1;
+  min-height: 0;
+  cursor: zoom-out;
+  background: #172336;
+}
+.bigPhoto .content,
+.bigPhoto .bookStrip {
+  display: none;
+}
+.bigPhoto .bookCaption,
+.bigPhoto .bookNav,
+.bigPhoto .bookHeading {
+  flex: none;
+}
+@media (max-width: 600px) {
+  .bookHeading h2,
+  .bookCaption strong {
+    font-size: 16px;
+  }
+  .bookStrip button {
+    flex-basis: 51px;
+    height: 49px;
+  }
+  .bookCaption,
+  .bookNav,
+  .bookStrip {
+    width: calc(100% - 28px);
+  }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  dialog.bigPhoto .book {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) min(36vw, 320px);
+    grid-template-rows: auto minmax(0, 1fr) auto;
+  }
+  .bigPhoto .bookFrame {
+    grid-column: 1;
+    grid-row: 1/4;
+    height: 100%;
+  }
+  .bigPhoto .bookHeading {
+    padding: 60px 12px 0;
+  }
+  .bigPhoto .bookCaption {
+    flex-direction: column;
+    justify-content: center;
+  }
+  .bigPhoto .bookNav {
+    gap: 5px;
+  }
+  .bigPhoto .bookNav button {
+    font-size: 14px;
+    gap: 1px;
+  }
+  .bigPhoto .bookNav .icon {
+    display: none;
+  }
+}
+dialog:not(.bigPhoto) .wideFrames .bookFrame {
+  height: min(54vw, 310px, 45dvh);
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .bigPhoto .book {
+    padding-bottom: 0;
+  }
+  .bigPhoto .bookNav {
+    padding-bottom: 10px;
+  }
+}

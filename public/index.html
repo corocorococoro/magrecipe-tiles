@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/app-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/app-192.png">
+<meta name="apple-mobile-web-app-title" content="マグレシピ">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="mobile-web-app-capable" content="yes">
+<title>マグレシピ | マグビルドの作り方図鑑</title>
+<meta name="description" content="マグビルドで何を作ろう？ 遊び方を選んで、写真や立体図から探せるマグネットブロックのレシピ集。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a href="./" class="brand" id="home" aria-label="マグレシピ トップ">
+<svg viewBox="0 0 58 53" aria-hidden="true"><g stroke-width="2.5" stroke-linejoin="round"><path fill="#ff7057" stroke="#ff7057" d="M4 23 16 4l12 19Z"/><path fill="#ffc22c" stroke="#ffc22c" d="M30 23 42 4l12 19Z"/><rect x="5" y="28" width="21" height="20" rx="3" fill="#03bba0" stroke="#03bba0"/><rect x="32" y="28" width="21" height="20" rx="3" fill="#4285f8" stroke="#4285f8"/><path stroke="white" fill="none" d="M11 19 16 11l5 8zm26 0 5-8 5 8zM10 33h11v10H10zm27 0h11v10H37z"/></g></svg>
+マグレシピ</a>
+<label class="search"><i data-i="search"></i><input type="search" id="query" placeholder="作りたいものを検索" aria-label="作りたいものを検索" autocomplete="off"></label>
+<nav><button id="favs" aria-label="お気に入り" aria-pressed="false"><i data-i="heart"></i><span>お気に入り</span></button>
+<button id="appMenu" hidden aria-label="ホーム画面に追加・オフライン保存" title="ホーム画面に追加・オフライン保存"><i data-i="download"></i></button></nav>
+</div>
+<div class="categoryRail"><nav class="wrap" id="cats" aria-label="遊び方"></nav></div>
+</header>
+<main class="wrap">
+<div class="toolbar">
+<div class="listTitle">
+<h1 tabindex="-1"><span id="heading">レシピ</span><small id="count" aria-live="polite"></small></h1>
+</div>
+<div class="tools"><button id="filter" aria-label="絞り込み"><i data-i="filter"></i><span>絞り込み</span></button></div>
+</div>
+<div id="tags"></div>
+<p id="hint" hidden></p>
+<div id="grid"></div>
+<div id="savedExamples" hidden></div>
+<div class="empty" id="empty" hidden><span id="emptyMessage"></span><button class="primary" id="reset">すべてのレシピを見る</button></div>
+<footer>マグレシピは非公式の作例集です。写真と動画の権利は各投稿者に帰属します。写真の手順は映像から読み取り、図解は独自に作成しています。手持ち判定は図解のパーツ数に基づき、実物での組み立ては未確認です。<br>対象年齢と製品の注意事項を守り、大人と一緒に遊んでください。<br><a href="https://kitwell-jp.com/blocks/magbuild/lp/" target="_blank" rel="noopener">マグビルド公式サイト ↗</a></footer>
+</main>
+<dialog id="dialog" aria-label="詳細"></dialog>
+<script src="offline-assets.js"></script><script src="app.js"></script>
+</body></html>

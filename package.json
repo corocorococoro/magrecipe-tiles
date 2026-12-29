@@ -1,0 +1,19 @@
+{
+  "name": "magrecipe-tiles",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node tools/build.js",
+    "dev": "npm run build && node tools/serve.js",
+    "test": "npm run build && node --test --test-concurrency=2 tests/offline.cjs tests/domain.js tests/catalog.cjs tests/books.js",
+    "format": "prettier --write src tests tools public/*.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "jsdom": "26.1.0",
+    "prettier": "3.6.2"
+  }
+}
